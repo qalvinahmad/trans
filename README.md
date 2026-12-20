@@ -2,6 +2,8 @@
 
 **A ride and delivery web app for motorcycles and cars**, with Trans Motor, Trans Mobil, Trans Mobil XL and Trans Kirim. Riders book, track, pay and rate. Partners go online, accept orders and earn. Everything runs in the browser on a city map the app draws itself.
 
+**Live demo:** https://trans-bay.vercel.app
+
 ![Trans promo](assets/promo.gif)
 
 ## Previews
